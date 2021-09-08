@@ -1,1 +1,1 @@
-* [[Install (インストール)]]
+ * [[Install-ColorfulBox]]（カラフルボックス）
