@@ -1,1 +1,74 @@
- * [[Install-ColorfulBox]]（カラフルボックス）
+* [[home]]
+* Overview
+  * [[Okinawa rail means logo（ヤンバルクイナ）]]
+* Install
+  * [[Install (インストール)]]
+  * [[Install-sakura]]（さくらのレンタルサーバ）
+    * [[Install-sakura-root]]（ドキュメントルート版）  
+  * [[Install-Xserver]]（XServer）
+  * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
+  * [[Install-ColorfulBox]]（カラフルボックス）
+  * [[install-CentOS7＋PHP7]]
+  * [[Update (アップデート)]]
+* Plans
+  * [[Road map(ロードマップ)]]  
+* Data
+  * [[Data history policy（データ履歴の方針）]]  
+* File Upload
+  * [[Upload Directory（ディレクトリ）]]
+  * [[File Upload with confirm（確認画面付きファイルアップロード）]]
+* Design
+  * [[Theme（テーマ）]]
+  * [[Font-Icon]]
+  * [[Button（ボタン）]]
+  * [[Display of input error]]（入力エラーの表示）
+* Multi Language
+  * [[Multi Language]]
+* Policies  
+  * [[Policies（権限）]]  
+  * [[Page Policies（ページ）]]
+  * [[URL]]
+* Plugin  
+  * [[Basic function（基本の関数）]]
+  * [[Opac（蔵書管理）]]
+  * [[OpeningCalendar（開館カレンダー）]]
+  * [[Template（テンプレート）]]
+  * [[Cabinet]]（キャビネット）
+  * [[User]]（ユーザ管理）
+  * [[Whatsnew]]（新着）
+  * [[Search]]（サイト内検索）
+  * [[Approval]]（承認機能）
+* WYSIWYG
+  * [[WYSIWYG]]
+* Session
+  * [[Session]]
+* Programing tips
+  * [[Rule]]（ルール）
+  * [[Laravel method tips]]
+  * [[Laravel reference pages]]
+  * [[PHP]]
+  * [[PHP_CodeSniffer]]
+  * [[Datetimepicker]]
+  * [[Hook（処理のフック）]]
+  * [[Mail]]
+  * [[SQL]]
+  * [[Pull-Request（Web画面上）]]
+  * [[Post]]
+  * [[Optimize]]
+  * [[Composer]]
+  * [[npm]]
+  * [[package.json]]
+  * [[コントローラー側の$this--can()-の調査]]
+  * [[API]]
+  * [[Test Case]]（テストケース）
+  * [[memo]]（永原のメモ）
+  * [[TCPDF]]（実装サンプル）
+  * [[Dusk]]（ブラウザテスト）
+* MIgration
+  * [[Migration from NC2]]
+  * [[CaptureFromNC3]]（NC3画面から）
+  * [[Import HTML Page]]
+  * [[Migration from other systems]]（ワンクリック移行）
+* Other
+  * [[Link]]
+  * [[MultiLanguage]]（多言語化の際の注意点）
